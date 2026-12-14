@@ -81,10 +81,13 @@ Analyzes property distribution across:
 - Monitor monthly performance to support effective sales planning.
 
 ## Tools and Technologies
-
-- Data Analysis
-- Data Visualization
-- Dashboard Development
+  
+- **Microsoft Excel:** Data cleaning, data preparation, and preliminary analysis.
+- **Microsoft Excel:** Dashboard development, data visualization, and interactive reporting.
+- **Power Query:** Data transformation and data cleaning.
+- **DAX (Data Analysis Expressions):** Creation of calculated measures and KPIs.
+- **Data Analytics:** Exploratory data analysis, performance measurement, and business insights.
+- **Data Visualization:** Charts, graphs, KPI cards, and interactive filters.
 
 ## Project Outcome
 
