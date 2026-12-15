@@ -96,5 +96,4 @@ This project demonstrates how data analytics can help real estate businesses mon
 ## Author
 
 Joshua Chisom
-
-Aspiring Data Analyst | SQL | Microsoft Excel | Power BI | Tableau
+Data Analyst | SQL | Microsoft Excel | Power BI | Tableau
